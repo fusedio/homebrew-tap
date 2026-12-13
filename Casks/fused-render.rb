@@ -1,6 +1,6 @@
 cask "fused-render" do
-  version "0.9.1"
-  sha256 "a7f9b4c21cc59e0952d00ea754c16decc69b59cc550850b7e23c770fde4d3924"
+  version "0.9.2"
+  sha256 "80e4e199b57ce21356d42b4848aa20ced886d0dced51459bb919a94bd7d7d581"
 
   url "https://d2ic19jpchjovp.cloudfront.net/fused-render-dmgs/FusedRender-#{version}.dmg"
   name "Fused Render"
